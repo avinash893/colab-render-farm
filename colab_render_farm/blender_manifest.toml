@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+
+id = "colab_render_farm"
+version = "1.0.0"
+name = "Colab Render Farm"
+tagline = "Render on 1+ Google Colab accounts and load outputs in Blender"
+maintainer = "avinash893"
+website = "https://github.com/avinash893/colab-render-farm"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+platforms = ["windows-x64", "linux-x64", "macos-arm64", "macos-x64"]
+
+tags = ["Render", "Pipeline", "System"]
+
+[permissions]
+network = "Google OAuth2 login and Colab API runtime communication"
+files = "Save OAuth tokens, temp .blend copies, and rendered outputs"

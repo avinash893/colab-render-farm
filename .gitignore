@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Blender outputs / local scratch scenes
+dist/
+scenes/
+*.blend
+*.blend1
+*.blend2
+colab_renders/
+
+# Local live test scripts & outputs (contain local paths / WSL references)
+tests/live_e2e_render.py
+tests/e2e_output/
+tests/_tmp_*
+
+# Secrets & credentials
+*token*.json
+*client_secret*.json
+accounts/
+.env
+*.pem
+*.key
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
